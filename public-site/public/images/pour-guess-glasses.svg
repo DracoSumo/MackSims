@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" width="480" height="370" fill="none">
+  <title>Three Pour Guess glasses at different scores</title>
+  <defs>
+    <linearGradient id="amber" x2="0" y2="1">
+      <stop stop-color="#ffe399"/><stop offset="1" stop-color="#f69219"/>
+    </linearGradient>
+    <linearGradient id="violet" x2="0" y2="1">
+      <stop stop-color="#e6bdff"/><stop offset="1" stop-color="#803dff"/>
+    </linearGradient>
+    <linearGradient id="mint" x2="0" y2="1">
+      <stop stop-color="#bbfff1"/><stop offset="1" stop-color="#29b799"/>
+    </linearGradient>
+    <g id="glass" stroke="#f9efff" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-58 0H58L42 188Q41 200 30 200H-30Q-41 200-42 188Z" stroke-width="5"/>
+      <path d="M-44 14L-32 155M44 14L41 48M-24 188H24" stroke-width="4" opacity=".6"/>
+      <path d="M-6 149a4 4 0 1 1 0 8a4 4 0 1 1 0-8M15 129a3 3 0 1 1 0 6a3 3 0 1 1 0-6M-14 115a2 2 0 1 1 0 4a2 2 0 1 1 0-4" stroke-width="2"/>
+    </g>
+    <path id="spark" d="M0-21Q3-3 16 0Q3 3 0 21Q-3 3-16 0Q-3-3 0-21Z"/>
+  </defs>
+  <g stroke="#ba94ff" opacity=".28">
+    <circle cx="240" cy="184" r="166"/><circle cx="240" cy="184" r="156" stroke-dasharray="2 10" stroke-width="3"/>
+  </g>
+  <ellipse cx="240" cy="317" rx="198" ry="14" fill="#100c21"/>
+  <g transform="translate(88 135) rotate(-11) scale(.84)">
+    <path fill="url(#violet)" d="M-41 104Q-19 94 0 103T41 102L34 182H-34Z"/>
+    <use href="#glass"/>
+  </g>
+  <g transform="translate(392 135) rotate(11) scale(.84)">
+    <path fill="url(#mint)" d="M-45 69Q-23 58 0 69T45 69L34 182H-34Z"/>
+    <use href="#glass"/>
+  </g>
+  <g transform="translate(240 82) scale(1.2)">
+    <path fill="url(#amber)" d="M-49 14H49L34 182H-34Z"/>
+    <path fill="#ffedd0" d="M-49 11H49L47 33Q32 25 10 34T-47 32Z"/>
+    <use href="#glass"/>
+    <path d="M-14 72L0 54L14 72L0 90Z" fill="#773923"/>
+    <path d="M-23 98H23" stroke="#773923" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffdc96">
+    <use href="#spark" x="139" y="70"/><use href="#spark" x="429" y="233"/>
+    <path d="M236 59l-3-32h14l-3 32zm-26 3l-20-22 10-7 15 26zm60 0l20-22-10-7-15 26z"/>
+  </g>
+  <g fill="#d9b6ff"><use href="#spark" x="349" y="66"/><use href="#spark" x="55" y="257"/></g>
+</svg>
