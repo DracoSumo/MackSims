@@ -1125,3 +1125,40 @@ button:focus-visible {
   max-width: 480px;
   margin: 0 auto 24px;
 }
+
+/* Featured game on the studio home page */
+.game-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: clamp(16px, 3vw, 40px);
+  align-items: center;
+  padding: clamp(24px, 4vw, 56px);
+  background: radial-gradient(ellipse at 80% 50%, #442179, transparent 56%), #151022;
+  border: 1px solid #543b6e;
+  border-radius: var(--radius-xl);
+}
+.game-feature h1 {
+  margin: 10px 0 16px;
+  font-size: clamp(2.25rem, 5vw, 4.4rem);
+  letter-spacing: -.055em;
+  line-height: 1.03;
+  text-wrap: balance;
+}
+.game-feature h1 span { color: #ffda90; }
+.game-feature p { color: #e2d7ef; font-size: 1.08rem; line-height: 1.55; max-width: 41ch; }
+.game-feature .hero-actions { margin: 24px 0 16px; }
+.game-feature img { width: 100%; height: auto; }
+.game-feature .game-time { color: #ffda90; font-size: .95rem; font-weight: 650; margin: 0; }
+.game-feature a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+.game-feature .btn { min-height: 48px; }
+.game-thumb { background: #311755; }
+.status-game { color: #a0edcd; background: #133631; }
+@media (max-width: 800px) {
+  .game-feature { grid-template-columns: minmax(0, 1fr); background: radial-gradient(ellipse at 50% 95%, #442179, transparent 52%), #151022; }
+  .game-feature img { width: min(100%, 300px); justify-self: center; }
+}
+@media (max-width: 480px) {
+  .game-feature { padding: 22px 18px 12px; }
+  .game-feature .hero-actions { gap: 8px; }
+  .game-feature .btn { width: 100%; white-space: normal; }
+}
